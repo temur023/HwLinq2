@@ -1,0 +1,14 @@
+D:\Alif\LinqHw2\LinqHw2\bin\Debug\net9.0\LinqHw2.exe
+D:\Alif\LinqHw2\LinqHw2\bin\Debug\net9.0\LinqHw2.deps.json
+D:\Alif\LinqHw2\LinqHw2\bin\Debug\net9.0\LinqHw2.runtimeconfig.json
+D:\Alif\LinqHw2\LinqHw2\bin\Debug\net9.0\LinqHw2.dll
+D:\Alif\LinqHw2\LinqHw2\bin\Debug\net9.0\LinqHw2.pdb
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\LinqHw2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\LinqHw2.AssemblyInfoInputs.cache
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\LinqHw2.AssemblyInfo.cs
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\LinqHw2.csproj.CoreCompileInputs.cache
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\LinqHw2.dll
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\refint\LinqHw2.dll
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\LinqHw2.pdb
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\LinqHw2.genruntimeconfig.cache
+D:\Alif\LinqHw2\LinqHw2\obj\Debug\net9.0\ref\LinqHw2.dll
